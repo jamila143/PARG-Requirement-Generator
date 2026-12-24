@@ -87,8 +87,8 @@ The `dataset/` folder holds two separate datasets. They are **not interchangeabl
 
 | File | Purpose | Online copy |
 | --- | --- | --- |
-| [`dataset/raw/PARG_Dataset_Final.xlsx`](dataset/raw/PARG_Dataset_Final.xlsx) | Source data used to train, validate, and test the NER model and process classifier. | [Google Sheets](https://docs.google.com/spreadsheets/d/1ga7fO2jz31HtORJQlQRWrDNjG2eTqVHfBRlEIFyqG1Y/edit?usp=sharing) |
-| [`dataset/validated/PARG_Expert_Validation.xlsx`](dataset/validated/PARG_Expert_Validation.xlsx) | Independent human expert review of the *generated* requirements (precision/recall/F1 reported in the paper). Not used for training. | [Google Sheets](https://docs.google.com/spreadsheets/d/1Fha33LR5f4oN4HQPSpGtlTRybMZD0rEfiu8mKxvdRbU/edit?usp=sharing) |
+| [`dataset/raw/PARG_Dataset_Final.xlsx`](Dataset/raw/PARG_Dataset_Final.xlsx) | Source data used to train, validate, and test the NER model and process classifier. | [Google Sheets](https://docs.google.com/spreadsheets/d/1ga7fO2jz31HtORJQlQRWrDNjG2eTqVHfBRlEIFyqG1Y/edit?usp=sharing) |
+| [`dataset/validated/PARG_Expert_Validation.xlsx`](Dataset/validated/PARG_Expert_Validation.xlsx) | Independent human expert review of the *generated* requirements (precision/recall/F1 reported in the paper). Not used for training. | [Google Sheets](https://docs.google.com/spreadsheets/d/1Fha33LR5f4oN4HQPSpGtlTRybMZD0rEfiu8mKxvdRbU/edit?usp=sharing) |
 
 > Before starting the backend, copy `dataset/raw/PARG_Dataset_Final.xlsx` into `backend/data/`.
 
